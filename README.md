@@ -81,7 +81,7 @@ ai_resume_ats
 
 Clone the repository
 
-git clone git clone https://github.com/CHAN-dhana/AI-Resume-ATS-Analyzer.git
+git clone git clone https://github.com/pranayasri12/AI-Resume-ATS-Analyzer
 
 Navigate to the project directory
 
@@ -131,10 +131,8 @@ http://127.0.0.1:8000/
 
 ## Author
 
-Chandana S
+M Pranayasri
 
-GitHub: https://github.com/CHAN-dhana
+GitHub: https://github.com/pranayasri12
 
-## License
 
-This project is for educational and learning purposes.
